@@ -91,7 +91,7 @@ soth-link-ai/
 ## Links
 - Live demo: https://soth-link-ai.vercel.app/
 - GitHub: https://github.com/DragonKingThe4th/soth-link-ai
-- Demo video: https://www.youtube.com/watch?v=yCpUfCvc-vY
+- Demo video: https://www.youtube.com/watch?v=cRwWTzOUpYQ
 
 ## License
 MIT — see `LICENSE`.
